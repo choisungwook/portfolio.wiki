@@ -6,3 +6,4 @@
 
 # 리눅스
 * [chrony 설정](https://github.com/choisungwook/portfolio/wiki/chrony)
+* [timedatectl](https://github.com/choisungwook/portfolio/wiki/timedatectl)
