@@ -4,4 +4,5 @@
   * [tekton 설치](https://github.com/choisungwook/portfolio/wiki/tekton_install)
   * [tekton 스프링부트](https://github.com/choisungwook/portfolio/wiki/tekton-springboot)
 
-# 기타
+# 리눅스
+* [chrony 설정](https://github.com/choisungwook/portfolio/wiki/chrony)
