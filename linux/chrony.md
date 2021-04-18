@@ -1,3 +1,4 @@
+# 개요
 이 문서는 chrony설정을 설명합니다.
 
 # chrony.conf
