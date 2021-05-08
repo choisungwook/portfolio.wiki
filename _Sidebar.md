@@ -1,4 +1,6 @@
 # 쿠버네티스
+* 템플릿
+  * [gitlab 사용자정의 템플릿](https://github.com/choisungwook/portfolio/tree/master/kubernetes/template/gitlab)  
 * helm차트
   * [redmine](https://github.com/choisungwook/portfolio/tree/master/kubernetes/helm/redmine)
 * tekton
