@@ -7,7 +7,7 @@
 
 # 소프트웨어 설정
 * gitlab
-  * [global config](https://github.com/choisungwook/portfolio/wiki/gitlab_selfsigned)
+  * [global config](https://github.com/choisungwook/portfolio/wiki/windows_globalconfig)
 
 # 리눅스
 * [chrony 설정](https://github.com/choisungwook/portfolio/wiki/chrony)
