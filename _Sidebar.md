@@ -6,6 +6,8 @@
 * tekton
   * [tekton 설치](https://github.com/choisungwook/portfolio/wiki/tekton_install)
   * [tekton 스프링부트](https://github.com/choisungwook/portfolio/wiki/tekton-springboot)
+* 기타
+  * [cert-manager self-signed](https://github.com/choisungwook/portfolio/wiki/cert-manager-selfsigned)
 
 # 소프트웨어 설정
 * gitlab
