@@ -1,6 +1,8 @@
 # 문제점
 git clone명령어 사용시 **unable to get local issuer certificate** 오류 발생
 
+![error.png](https://github.com/choisungwook/portfolio/blob/master/wikiimgs/git_ca_error.png)
+
 <br>
 
 # 문제 원인
