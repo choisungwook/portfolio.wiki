@@ -8,6 +8,7 @@
   * [tekton 스프링부트](https://github.com/choisungwook/portfolio/wiki/tekton-springboot)
 * 기타
   * [cert-manager self-signed](https://github.com/choisungwook/portfolio/wiki/cert-manager-selfsigned)
+  * [cluster-admin 권한을 갖는 serviceaccount 계정 생성](https://github.com/choisungwook/portfolio/wiki/cluster-admin)
 
 # 소프트웨어 설정
 * gitlab
