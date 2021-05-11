@@ -22,3 +22,6 @@
 * [chrony 설정](https://github.com/choisungwook/portfolio/wiki/chrony)
 * [timedatectl](https://github.com/choisungwook/portfolio/wiki/timedatectl)
 * [nfs서버 설치](https://github.com/choisungwook/portfolio/wiki/nfs)
+
+# 기타
+* [학습에 유용한 링크 정리](https://github.com/choisungwook/portfolio/wiki/open_lecture)
