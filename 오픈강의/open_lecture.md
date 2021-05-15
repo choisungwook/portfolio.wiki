@@ -3,3 +3,4 @@
 # AWS
 * [1] [천만 사용자를 위한 AWS 클라우드 아키텍처 진화하기 - 이창수 솔루션즈 아키텍트(AWS 코리아)](https://youtu.be/HI0fPiZpniY)
 * [2] [마이크로서비스를 위한 AWS 아키텍처 패턴 및 모범 사례](https://youtu.be/_8ylg-DLnBY)
+* [3] [데이터베이스 입문](https://brunch.co.kr/@dan-kim#articles)
