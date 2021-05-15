@@ -8,7 +8,7 @@
 import requests
 # from requests.structures import CaseInsensitiveDict
 
-url = "https://reqbin.com/echo/get/json"
+url = "<your url>"
 
 # headers = CaseInsensitiveDict()
 headers = {}
