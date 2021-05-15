@@ -25,6 +25,7 @@
 
 # 파이썬
 * [logging 모듈 yaml설정](https://github.com/choisungwook/portfolio/wiki/logger)
+* [파이썬 request bearer token 설정](https://github.com/choisungwook/portfolio/wiki/requests_auth)
 
 # 기타
 * [학습에 유용한 링크 정리](https://github.com/choisungwook/portfolio/wiki/open_lecture)
