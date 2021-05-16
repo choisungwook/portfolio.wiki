@@ -27,6 +27,7 @@
 * [timedatectl](https://github.com/choisungwook/portfolio/wiki/timedatectl)
 * [nfs서버 설치](https://github.com/choisungwook/portfolio/wiki/nfs)
 * [tree 명령어](https://github.com/choisungwook/portfolio/wiki/tree)
+* [selinux 비활성화](https://github.com/choisungwook/portfolio/wiki/disable_selinux)
 
 # 파이썬
 * [logging 모듈 yaml설정](https://github.com/choisungwook/portfolio/wiki/logger)
