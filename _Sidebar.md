@@ -13,6 +13,7 @@
 
 # vagrant
 * [파일 복사방법](https://github.com/choisungwook/portfolio/wiki/vagrant_copy)
+* [yaml파일 로드](https://github.com/choisungwook/portfolio/wiki/vagrant_configyaml)
 
 # 소프트웨어 설정
 * gitlab
