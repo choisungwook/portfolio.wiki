@@ -23,9 +23,10 @@ class Example(db.Models):
     ...
 ```
 
+<br>
+
 # select, where
 > 참고자료: https://flask-sqlalchemy.palletsprojects.com/en/2.x/queries/#querying-records
-
 
 * 객체.filter_by(컬럼1=검색조건).first()
 
