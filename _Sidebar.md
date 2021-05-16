@@ -14,6 +14,7 @@
 # 소프트웨어 설정
 * gitlab
   * [global config](https://github.com/choisungwook/portfolio/wiki/windows_globalconfig)
+  * [restapi 계정생성](https://github.com/choisungwook/portfolio/wiki/createuser)
   * [git self-signed 등록](https://github.com/choisungwook/portfolio/wiki/gitlab_selfsigned)
 * [nexus 백업](https://github.com/choisungwook/portfolio/wiki/nexus_backup)
 
