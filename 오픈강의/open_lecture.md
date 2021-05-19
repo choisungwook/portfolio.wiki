@@ -12,3 +12,6 @@
 
 # 빅데이터 에코시스템
 * [1] [빅데이터 - 하둡, 하이브로 시작하기](https://wikidocs.net/23281)
+* [2] [ansible](https://medium.com/analytics-vidhya/set-up-a-hadoop-cluster-using-ansible-b218bf4ce602)
+* [3] [ansible](https://www.linkedin.com/pulse/configure-hadoop-cluster-using-ansible-playbook-bhupendra-tale)
+* [4] [ansible](https://github.com/objectrocket/ansible-hadoop)
