@@ -34,6 +34,8 @@
 * [request bearer token 설정](https://github.com/choisungwook/portfolio/wiki/requests_auth)
 * [requset https-selfsigned인증서 요청거절 해결](https://github.com/choisungwook/portfolio/wiki/request_selfsigned)
 
+<br>
+
 * flask
   * [flask ORM - sqlalchemy](https://github.com/choisungwook/portfolio/wiki/sqlalchemy)
   * [jinja2 flash message](https://github.com/choisungwook/portfolio/wiki/jinja2_flash)
