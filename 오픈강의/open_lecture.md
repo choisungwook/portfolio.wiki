@@ -9,3 +9,6 @@
 
 # flask
 * [1] [flask jwt](https://youtu.be/J5bIPtEbS0Q)
+
+# 빅데이터 에코시스템
+* [1] [빅데이터 - 하둡, 하이브로 시작하기](https://wikidocs.net/23281)
