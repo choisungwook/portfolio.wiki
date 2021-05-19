@@ -40,6 +40,7 @@
   * [flask ORM - sqlalchemy](https://github.com/choisungwook/portfolio/wiki/sqlalchemy)
   * [jinja2 flash message](https://github.com/choisungwook/portfolio/wiki/jinja2_flash)
   * [jinja2 dict](https://github.com/choisungwook/portfolio/wiki/jinja_dict)
+  * [flask-login - currentuser](https://github.com/choisungwook/portfolio/wiki/flasklogin_currentuser)
 
 # 기타
 * [학습에 유용한 링크 정리](https://github.com/choisungwook/portfolio/wiki/open_lecture)
