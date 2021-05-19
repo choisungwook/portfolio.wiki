@@ -31,7 +31,7 @@ class Demo():
     print(current_user.email)
 
 class User(UserMixin, db.Model):
-    __table__name = 'user'
+    __tablename__  = 'user'
 
     # 스키마 정의
     id = db.Column(db.Integer, primary_key=True)
