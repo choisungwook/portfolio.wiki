@@ -15,3 +15,6 @@
 * [2] [ansible](https://medium.com/analytics-vidhya/set-up-a-hadoop-cluster-using-ansible-b218bf4ce602)
 * [3] [ansible](https://www.linkedin.com/pulse/configure-hadoop-cluster-using-ansible-playbook-bhupendra-tale)
 * [4] [ansible](https://github.com/objectrocket/ansible-hadoop)
+
+# 쿠버네티스 로그 시스템
+* [1] [grafana 시작](https://youtu.be/0n2UNzk2OaI)
