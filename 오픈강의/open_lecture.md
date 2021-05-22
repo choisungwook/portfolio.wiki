@@ -23,3 +23,4 @@
 * [1] [gitlab 메뉴얼](https://youtu.be/OAoEJdfCFQM)
 * [2] [Gitlab과 Kubernetes를 통한 CI/CD구축](https://youtu.be/q4tvGJj9lK8)
 * [3] [gitlab on-premises ci-cd dns해결](https://github.com/kubernetes/minikube/issues/2735)
+* [4] [gitlab runner.yml](https://adambcomer.com/blog/install-gitlab-runner-kubernetes/)
