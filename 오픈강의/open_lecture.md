@@ -18,3 +18,6 @@
 
 # 쿠버네티스 로그 시스템
 * [1] [grafana 시작](https://youtu.be/0n2UNzk2OaI)
+
+# gitlab
+* [1] [gitlab 메뉴얼](https://youtu.be/OAoEJdfCFQM)
