@@ -25,3 +25,7 @@
 * [2] [Gitlab과 Kubernetes를 통한 CI/CD구축](https://youtu.be/q4tvGJj9lK8)
 * [3] [gitlab on-premises ci-cd dns해결](https://github.com/kubernetes/minikube/issues/2735)
 * [4] [gitlab runner.yml](https://adambcomer.com/blog/install-gitlab-runner-kubernetes/)
+
+# jenkins
+* [1] [kubernetes plugins and podtemplate](https://www.programmersought.com/article/19187132195/)
+* [2] [pod template 시연과 효율성 소개](https://youtu.be/0dbUQYDUXbw)
