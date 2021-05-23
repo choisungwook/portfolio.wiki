@@ -33,3 +33,4 @@
 * [4] [kubernetes plugin 공식 메뉴얼](https://plugins.jenkins.io/kubernetes/)
 * [4] [배달의 민족 젠킨스 조회로직 개선](https://woowabros.github.io/experience/2021/04/06/fetch-jenkins-api-async.html)
 * [5] [jenkins podtemplate 요약](https://blog.voidmainvoid.net/140)
+* [6] ["build -> docker push -> argocd" podtemplate](https://github.com/argoproj/argo-cd-hello-world-app/blob/master/Jenkinsfile)
