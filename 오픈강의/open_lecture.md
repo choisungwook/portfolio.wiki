@@ -5,6 +5,7 @@
 * [2] [마이크로서비스를 위한 AWS 아키텍처 패턴 및 모범 사례](https://youtu.be/_8ylg-DLnBY)
 * [3] [데이터베이스 입문](https://brunch.co.kr/@dan-kim#articles)
 * [4] [생활코딩 데이터베이스 모델링](https://www.youtube.com/watch?v=1d38YZKCM88&list=PLuHgQVnccGMDF6rHsY9qMuJMd295Yk4sa&index=1)
+* [5] [EFS](https://youtu.be/TLBKBjj_-Qo)
 
 
 # flask
