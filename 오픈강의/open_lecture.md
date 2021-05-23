@@ -30,3 +30,4 @@
 * [1] [kubernetes plugins and podtemplate](https://www.programmersought.com/article/19187132195/)
 * [2] [pod template 시연과 효율성 소개](https://youtu.be/0dbUQYDUXbw)
 * [3] [git 플러그인](https://www.jenkins.io/doc/pipeline/steps/git/#-git-%20git)
+* [4] [kubernetes plugin 공식 메뉴얼](https://plugins.jenkins.io/kubernetes/)
