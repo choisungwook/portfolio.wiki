@@ -32,3 +32,4 @@
 * [3] [git 플러그인](https://www.jenkins.io/doc/pipeline/steps/git/#-git-%20git)
 * [4] [kubernetes plugin 공식 메뉴얼](https://plugins.jenkins.io/kubernetes/)
 * [4] [배달의 민족 젠킨스 조회로직 개선](https://woowabros.github.io/experience/2021/04/06/fetch-jenkins-api-async.html)
+* [5] [jenkins podtemplate 요약](https://blog.voidmainvoid.net/140)
