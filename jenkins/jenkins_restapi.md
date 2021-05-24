@@ -3,5 +3,8 @@
 
 * 아래 예제는 https://choilab.com/jenkins1도메인에서 test1폴더를 생성
 ```sh
- curl -XPOST -k 'https://choilab.com/jenkins1/gins.folder.Folder&from=&json={"name":"test1","mode":"com.cloudbees.hudson.plugins.folder.Folder","from":"","Submit":"OK"}&Submit=OK' --user admin:<access_token> -H "Content-Type:application/x-www-form-urlencoded"
+ curl -XPOST -k \
+ 'https://choilab.com/jenkins1/gins.folder.Folder&from=&json={"name":"test1","mode":"com.cloudbees.hudson.plugins.folder.Folder","from":"","Submit":"OK"}&Submit=OK' \
+ --user admin:<access_token> \
+ -H "Content-Type:application/x-www-form-urlencoded"
 ```
