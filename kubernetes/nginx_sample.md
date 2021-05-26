@@ -34,4 +34,5 @@ spec:
   ports:
   - port: 80
     targetPort: 80
+  type: NodePort
 ```
