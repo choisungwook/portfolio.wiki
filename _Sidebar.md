@@ -1,6 +1,7 @@
 # 쿠버네티스
 * 템플릿
   * [gitlab 사용자정의 템플릿](https://github.com/choisungwook/portfolio/tree/master/kubernetes/template/gitlab)  
+  * [nginx-test deployment, svc](https://github.com/choisungwook/portfolio/wiki/nginx_sample)
 * helm차트
   * [redmine](https://github.com/choisungwook/portfolio/tree/master/kubernetes/helm/redmine)
 * tekton
