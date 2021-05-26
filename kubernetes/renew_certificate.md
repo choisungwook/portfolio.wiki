@@ -27,6 +27,7 @@ kubeadm alpha certs check-expiration
 
 # kubeconfig 복사
 ```sh
+cp /etc/Kubernetes/admin.conf $HOME/.kube/config
 chown $(id -u):$(id -g) $HOME/.kube/config
 chmod 777 $HOME/.kube/config
 ```
