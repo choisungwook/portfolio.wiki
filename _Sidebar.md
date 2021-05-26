@@ -2,13 +2,13 @@
 * 템플릿
   * [gitlab 사용자정의 템플릿](https://github.com/choisungwook/portfolio/tree/master/kubernetes/template/gitlab)  
   * [nginx-test deployment, svc](https://github.com/choisungwook/portfolio/wiki/nginx_sample)
-* [쿠버네티스 인증서 갱신](https://github.com/choisungwook/portfolio/wiki/renew_certificate)
 * helm차트
   * [redmine](https://github.com/choisungwook/portfolio/tree/master/kubernetes/helm/redmine)
 * tekton
   * [tekton 설치](https://github.com/choisungwook/portfolio/wiki/tekton_install)
   * [tekton 스프링부트](https://github.com/choisungwook/portfolio/wiki/tekton-springboot)
 * 기타
+  * [쿠버네티스 인증서 갱신](https://github.com/choisungwook/portfolio/wiki/renew_certificate)
   * [cert-manager self-signed](https://github.com/choisungwook/portfolio/wiki/cert-manager-selfsigned)
   * [cluster-admin 권한을 갖는 serviceaccount 계정 생성](https://github.com/choisungwook/portfolio/wiki/cluster-admin)
   * [쉘명령어를 stdout으로 출력](https://github.com/choisungwook/portfolio/wiki/stdout_inputcommand)
