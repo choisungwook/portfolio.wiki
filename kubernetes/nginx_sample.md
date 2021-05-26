@@ -1,3 +1,7 @@
+# 개요
+* nginx 테스트용 deployment, service
+
+```yaml
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -30,3 +34,4 @@ spec:
   ports:
   - port: 80
     targetPort: 80
+```
