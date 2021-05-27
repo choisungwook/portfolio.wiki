@@ -13,11 +13,46 @@ curl -XPOST -k \
 
 ## 폴더에 파이프라인 유형 잡 생성
 > reference: https://gist.github.com/stuart-warren/7786892
+* <name>을 잡이름으로 수정
+
 
 ```sh
 curl -k -XPOST \
-'http://choilab.com/jenkins1/job/today5-1-1/createItem?name=try1' \
+'http://choilab.com/jenkins1/job/<name>/createItem?name=try1' \
 --data-binary @config.xml \
 -H "Content-Type:text/xml" \
 --user admin:<access token>
+```
+
+* config.xml은 url, name
+```xml
+<?xml version='1.1' encoding='UTF-8'?>
+<flow-definition plugin="workflow-job@2.40">
+  <actions/>
+  <description></description>
+  <keepDependencies>false</keepDependencies>
+  <properties/>
+  <definition class="org.jenkinsci.plugins.workflow.cps.CpsScmFlowDefinition" plugin="workflow-cps@2.90">
+    <scm class="hudson.plugins.git.GitSCM" plugin="git@4.7.1">
+      <configVersion>2</configVersion>
+      <userRemoteConfigs>
+        <hudson.plugins.git.UserRemoteConfig>
+          <url>https://github.com/choisungwookDevops/jenkins-podtemplate-springboot.git</url> <!-- git repo url -->
+        </hudson.plugins.git.UserRemoteConfig>
+      </userRemoteConfigs>
+      <branches>
+        <hudson.plugins.git.BranchSpec>
+          <name>*/main</name>  <!-- 브랜치 -->
+        </hudson.plugins.git.BranchSpec>
+      </branches>
+      <doGenerateSubmoduleConfigurations>false</doGenerateSubmoduleConfigurations>
+      <submoduleCfg class="empty-list"/>
+      <extensions/>
+    </scm>
+    <scriptPath>Jenkinsfile</scriptPath> <!-- jenkinsfile 이름 -->
+    <lightweight>true</lightweight>
+  </definition>
+  <triggers/>
+  <disabled>false</disabled>
+</flow-definition>
 ```
