@@ -18,7 +18,7 @@ curl -XPOST -k \
 
 ```sh
 curl -k -XPOST \
-'http://choilab.com/jenkins1/job/<name>/createItem?name=try1' \
+'http://choilab.com/jenkins1/job/<foldername>/createItem?name=<jobname>' \
 --data-binary @config.xml \
 -H "Content-Type:text/xml" \
 --user admin:<access token>
