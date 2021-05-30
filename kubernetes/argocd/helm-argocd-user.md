@@ -40,7 +40,7 @@ helm install -n argocd -f override_values.yaml argocd argo/argo-cd
 # 초기 비밀번호
 * secret argocd-initial-admin-secret에 존재
 ```
-kubectl get secret -n argocd argocd-initial-admin-secret
+kubectl get secret -n argocd2 argocd-initial-admin-secret -o jsonpath='{.data.password}' | base64 -d; echo
 ```
 
 <br>
