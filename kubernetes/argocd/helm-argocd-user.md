@@ -37,5 +37,20 @@ helm install -n argocd -f override_values.yaml argocd argo/argo-cd
 
 <br>
 
+# 초기 비밀번호
+* secret argocd-initial-admin-secret에 존재
+```
+kubectl get secret -n argocd argocd-initial-admin-secret
+```
+
+<br>
+
+# 비밀번호 변경
+```
+argocd account update-password --account adminlogin --current-password '<초기비밀번호>' --new-password  password1234
+```
+
+<br>
+
 # 참고자료
 * https://faun.pub/create-argo-cd-local-users-9e830db3763f
