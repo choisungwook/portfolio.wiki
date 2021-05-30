@@ -7,6 +7,7 @@
   * [redmine](https://github.com/choisungwook/portfolio/tree/master/kubernetes/helm/redmine)
 * argocd
   * [arogcd user, 권한설정](https://github.com/choisungwook/portfolio/wiki/helm-argocd-user)
+  * [argocd login, accesstoekn 생성](https://github.com/choisungwook/portfolio/wiki/argocd-login)
 * tekton
   * [tekton 설치](https://github.com/choisungwook/portfolio/wiki/tekton_install)
   * [tekton 스프링부트](https://github.com/choisungwook/portfolio/wiki/tekton-springboot)
