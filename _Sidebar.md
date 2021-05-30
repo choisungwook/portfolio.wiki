@@ -5,6 +5,7 @@
   * [argocd-cli template](https://github.com/choisungwook/portfolio/wiki/argocd-cli-template)
 * helm차트
   * [redmine](https://github.com/choisungwook/portfolio/tree/master/kubernetes/helm/redmine)
+  * [nexus](https://github.com/choisungwook/portfolio/wiki/nexus)
 * argocd
   * [arogcd user, 권한설정](https://github.com/choisungwook/portfolio/wiki/helm-argocd-user)
   * [argocd login, accesstoekn 생성](https://github.com/choisungwook/portfolio/wiki/argocd-login)
