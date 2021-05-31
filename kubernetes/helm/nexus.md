@@ -22,9 +22,16 @@
 * ingress subpath 변경
   * nexus.env: NEXUS_CONTENT
   * ingress.hostPath: NEXUS_CONTENT에 설정한 값으로 변경
-
+* docker
+  * helm nexus에서는 docker ingress설정이 필수
 ```yaml
 nexus:
+  docker:
+    enabled: true
+    registries:
+      - port: 5000
+        host: docker.choilab.com
+        secretName: docker-ssl
   env:
   - name: NEXUS_CONTEXT
     value: nexus
@@ -39,7 +46,9 @@ ingress:
     kubernetes.io/ingress.class: nginx
   hostPath: /nexus
   hostRepo: choilab.com
-  tls: []
+  tls:
+    - hosts:
+      - docker.choilab.com
 service:
   serviceType: NodePort
 ```
