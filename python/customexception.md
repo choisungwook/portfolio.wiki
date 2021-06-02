@@ -14,7 +14,8 @@ class UserDefinedException(Exception):
 from exception import UserDefinedException
 
 try:
-    a = 3/0
+    a = "helloworld"
+    raise UserDefinedException("do you see me?")
 except Exception as e:
     print(f"error: {e}")
 ```
