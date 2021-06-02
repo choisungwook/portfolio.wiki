@@ -46,6 +46,7 @@
 * [request bearer token 설정](https://github.com/choisungwook/portfolio/wiki/requests_auth)
 * [requset https-selfsigned인증서 요청거절 해결](https://github.com/choisungwook/portfolio/wiki/request_selfsigned)
 * [argparse](https://github.com/choisungwook/portfolio/wiki/argparse)
+* [커스텀예외정의](https://github.com/choisungwook/portfolio/wiki/customexception)
 
 <br>
 
