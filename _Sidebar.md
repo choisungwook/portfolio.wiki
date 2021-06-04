@@ -19,6 +19,9 @@
   * [cluster-admin 권한을 갖는 serviceaccount 계정 생성](https://github.com/choisungwook/portfolio/wiki/cluster-admin)
   * [쉘명령어를 stdout으로 출력](https://github.com/choisungwook/portfolio/wiki/stdout_inputcommand)
 
+# ansible
+  * [파일복사](https://github.com/choisungwook/portfolio/wiki/ansible_copyfile)
+
 # vagrant
 * [파일 복사방법](https://github.com/choisungwook/portfolio/wiki/vagrant_copy)
 * [yaml파일 로드](https://github.com/choisungwook/portfolio/wiki/vagrant_configyaml)
