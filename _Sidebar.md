@@ -22,6 +22,8 @@
 # ansible
   * [파일복사](https://github.com/choisungwook/portfolio/wiki/ansible_copyfile)
   * [when_failed](https://github.com/choisungwook/portfolio/wiki/when_failed)
+  * [서비스 관리](https://github.com/choisungwook/portfolio/wiki/ansible_service)
+
 # vagrant
 * [파일 복사방법](https://github.com/choisungwook/portfolio/wiki/vagrant_copy)
 * [yaml파일 로드](https://github.com/choisungwook/portfolio/wiki/vagrant_configyaml)
