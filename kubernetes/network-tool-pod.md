@@ -1,5 +1,5 @@
 # 개요
-* nginx 테스트용 yaml
+* network 테스트용 template
 
 <br>
 
