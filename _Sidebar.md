@@ -1,9 +1,10 @@
 # 쿠버네티스
 * 템플릿
-  * [gitlab 사용자정의 템플릿](https://github.com/choisungwook/portfolio/tree/master/kubernetes/template/gitlab)  
-  * [nginx-test deployment, svc](https://github.com/choisungwook/portfolio/wiki/nginx_sample)
+  * [gitlab 사용자정의 template](https://github.com/choisungwook/portfolio/tree/master/kubernetes/template/gitlab)  
+  * [nginx-test template](https://github.com/choisungwook/portfolio/wiki/nginx_sample)
   * [argocd-cli template](https://github.com/choisungwook/portfolio/wiki/argocd-cli-template)
-  * [metalLB](https://github.com/choisungwook/portfolio/wiki/metalLB)
+  * [metalLB template](https://github.com/choisungwook/portfolio/wiki/metalLB)
+  * [network test template](https://github.com/choisungwook/portfolio/wiki/network-tool-pod)
 * helm차트
   * [redmine](https://github.com/choisungwook/portfolio/tree/master/kubernetes/helm/redmine)
   * [nexus](https://github.com/choisungwook/portfolio/wiki/nexus)
