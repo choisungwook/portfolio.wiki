@@ -1,8 +1,18 @@
 
 # 준비
+
+## helm repo 추가
 ```sh
 helm repo add jetstack https://charts.jetstack.io
 helm repo update
+```
+
+## override_values.yml 설정
+```yaml
+installCRDs: true
+extraArgs:
+  - --dns01-recursive-nameservers-only
+  - --dns01-recursive-nameservers=8.8.8.8:53
 ```
 
 <br>
@@ -13,8 +23,8 @@ helm install \
   cert-manager jetstack/cert-manager \
   --namespace cert-manager \
   --create-namespace \
-  --version v1.3.1 \
-  --set installCRDs=true
+  -f override_values.yml
+  # --version v1.3.1 \
 ```
 
 # 참고자료
