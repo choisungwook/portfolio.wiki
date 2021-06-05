@@ -3,6 +3,7 @@
   * [gitlab 사용자정의 템플릿](https://github.com/choisungwook/portfolio/tree/master/kubernetes/template/gitlab)  
   * [nginx-test deployment, svc](https://github.com/choisungwook/portfolio/wiki/nginx_sample)
   * [argocd-cli template](https://github.com/choisungwook/portfolio/wiki/argocd-cli-template)
+  * [metalLB](https://github.com/choisungwook/portfolio/wiki/metalLB)
 * helm차트
   * [redmine](https://github.com/choisungwook/portfolio/tree/master/kubernetes/helm/redmine)
   * [nexus](https://github.com/choisungwook/portfolio/wiki/nexus)
@@ -19,7 +20,6 @@
   * [cert-manager self-signed](https://github.com/choisungwook/portfolio/wiki/cert-manager-selfsigned)
   * [cluster-admin 권한을 갖는 serviceaccount 계정 생성](https://github.com/choisungwook/portfolio/wiki/cluster-admin)
   * [쉘명령어를 stdout으로 출력](https://github.com/choisungwook/portfolio/wiki/stdout_inputcommand)
-  * [metalLB](https://github.com/choisungwook/portfolio/wiki/metalLB)
 
 # ansible
   * [파일복사](https://github.com/choisungwook/portfolio/wiki/ansible_copyfile)
