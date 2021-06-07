@@ -16,8 +16,10 @@
 * tekton
   * [tekton 설치](https://github.com/choisungwook/portfolio/wiki/tekton_install)
   * [tekton 스프링부트](https://github.com/choisungwook/portfolio/wiki/tekton-springboot)
-* 기타
+* cert-manager
+  * [let's encrypt](https://github.com/choisungwook/portfolio/wiki/cert-manager-letsencrypt)
   * [쿠버네티스 인증서 갱신](https://github.com/choisungwook/portfolio/wiki/renew_certificate)
+* 기타
   * [cert-manager self-signed](https://github.com/choisungwook/portfolio/wiki/cert-manager-selfsigned)
   * [cluster-admin 권한을 갖는 serviceaccount 계정 생성](https://github.com/choisungwook/portfolio/wiki/cluster-admin)
   * [쉘명령어를 stdout으로 출력](https://github.com/choisungwook/portfolio/wiki/stdout_inputcommand)
