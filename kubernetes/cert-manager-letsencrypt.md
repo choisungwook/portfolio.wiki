@@ -16,7 +16,7 @@
 * 인증서 주체는 stage, prod로 분류
 
 
-## ClusterIssuer
+## stage ClusterIssuer
 ```yaml
 apiVersion: cert-manager.io/v1
 kind: Issuer
@@ -25,10 +25,9 @@ metadata:
 spec:
   acme:
     # The ACME server URL
-    # server: https://acme-staging-v02.api.letsencrypt.org/directory
-    server: https://acme-v02.api.letsencrypt.org/directory
+    server: https://acme-staging-v02.api.letsencrypt.org/directory
     # Email address used for ACME registration
-    email: admin@test.com
+    email: <your@email>
     # Name of a secret used to store the ACME account private key
     privateKeySecretRef:
       name: letsencrypt-staging
@@ -38,6 +37,29 @@ spec:
           ingress:
             class: nginx
 ```
+
+## prod ClusterIssuer
+```yaml
+apiVersion: cert-manager.io/v1
+kind: Issuer
+metadata:
+  name: letsencrypt-staging
+spec:
+  acme:
+    # The ACME server URL
+    server: https://acme-v02.api.letsencrypt.org/directory
+    # Email address used for ACME registration
+    email: <your@email>
+    # Name of a secret used to store the ACME account private key
+    privateKeySecretRef:
+      name: letsencrypt-staging
+    # Enable the HTTP-01 challenge provider
+    solvers:
+      - http01:
+          ingress:
+            class: nginx
+```
+
 
 ## certificate <-- 사용하지 않음(deprecated)
 ```yaml
