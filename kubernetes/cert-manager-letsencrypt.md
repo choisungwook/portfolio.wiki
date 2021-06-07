@@ -75,15 +75,16 @@ spec:
 apiVersion: cert-manager.io/v1
 kind: Certificate
 metadata:
-  name: nginx-ssl-dev
+  name: test-staging-test
 spec:
-  commonName: choilab.xyz
-  dnsNames:
-    - test.choilab.xyz
-  secretName: nginx-ssl-dev
+  secretName: test-abcde
   issuerRef:
-    name: nginx-ssl-dev
+    name: test-staging
     kind: ClusterIssuer
+  commonName: 'choilab.xyz'
+  dnsNames:
+  - choilab.xyz
+  - test3.choilab.xyz
 ```
 
 <br>
