@@ -1,4 +1,10 @@
+# 개요
+* cert-manager let's encrypt 발급
+
+<br>
+
 # 준비
+* 외부 통신이 되는 환경
 * 도메인
 * 쿠버네티스 클러스터
 * cert-manager 설치
@@ -6,23 +12,26 @@
 <br>
 
 # clusterissue 생성
-* 쿠저네티스 전체에 cert-manager 적용
+* 모든 네임스페이스에 적용되는 인증서 주체를 생성
+* 인증서 주체는 stage, prod로 분류
+
 
 ## ClusterIssuer
 ```yaml
-apiVersion: cert-manager.io/v1alpha2
-kind: ClusterIssuer
+apiVersion: cert-manager.io/v1
+kind: Issuer
 metadata:
-  name: nginx-ssl-dev
+  name: letsencrypt-staging
 spec:
   acme:
     # The ACME server URL
-    server: https://acme-staging-v02.api.letsencrypt.org/directory
+    # server: https://acme-staging-v02.api.letsencrypt.org/directory
+    server: https://acme-v02.api.letsencrypt.org/directory
     # Email address used for ACME registration
-    email: <your-email>
+    email: admin@test.com
     # Name of a secret used to store the ACME account private key
     privateKeySecretRef:
-      name: nginx-ssl-dev
+      name: letsencrypt-staging
     # Enable the HTTP-01 challenge provider
     solvers:
       - http01:
@@ -30,7 +39,7 @@ spec:
             class: nginx
 ```
 
-## certificate
+## certificate <-- 사용하지 않음(deprecated)
 ```yaml
 apiVersion: cert-manager.io/v1
 kind: Certificate
@@ -54,63 +63,61 @@ spec:
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: nginx-test
+  name: nginx-test3
   labels:
-    app: nginx-test
+    app: nginx-test3
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels:
-      app: nginx-test
+      app: nginx-test3
   template:
     metadata:
       labels:
-        app: nginx-test
+        app: nginx-test3
     spec:
       containers:
       - name: nginx
         image: nginx:latest
         ports:
         - containerPort: 80
-        - containerPort: 443
 ---
 apiVersion: v1
 kind: Service
 metadata:
-  name: nginx-test
+  name: nginx-test3
 spec:
   selector:
-    app: nginx-test
+    app: nginx-test3
   ports:
   - port: 80
     targetPort: 80
-  - port: 443
-    targetPort: 443
   type: NodePort
 ---
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: nginx-test
+  name: nginx-test3
   annotations:
-    cert-manager.io/cluster-issuer: "<your clusterissuer name>"
+    kubernetes.io/ingress.class: "nginx"
+    cert-manager.io/issuer: "prod"
 spec:
+  tls:
+    - hosts:
+      - test2.choilab.xyz
+      secretName: stage-test-prod-4
   rules:
-  - host: <your domain>
+  - host: test2.choilab.xyz
     http:
       paths:
       - pathType: Prefix
         path: "/"
         backend:
           service:
-            name: nginx-test
+            name: nginx-test3
             port:
               number: 80
-  tls:
-  - hosts:
-    - <your domain>
-    secretName: <your secret>
-    
+
 ```
 
 
