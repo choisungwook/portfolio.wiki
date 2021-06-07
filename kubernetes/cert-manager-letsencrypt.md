@@ -5,7 +5,7 @@
 
 # 준비
 * 외부 통신이 되는 환경
-* 도메인
+* 도메인과 cloudflare 연동
 * 쿠버네티스 클러스터
 * cert-manager 설치
 
@@ -17,6 +17,8 @@
 
 
 ## stage ClusterIssuer
+> cloudflare secret 생성방법: https://cert-manager.io/docs/configuration/acme/dns01/cloudflare/#api-keys
+
 ```yaml
 apiVersion: cert-manager.io/v1
 kind: ClusterIssuer
@@ -31,14 +33,19 @@ spec:
     # Name of a secret used to store the ACME account private key
     privateKeySecretRef:
       name: letsencrypt-staging
-    # Enable the HTTP-01 challenge provider
+    # Enable the challenge provider
     solvers:
-      - http01:
-          ingress:
-            class: nginx
+      - dns01:
+          cloudflare:
+            email: <your-email>
+            apiTokenSecretRef:
+              name: cloudflare-api-token-secret
+              key: api-token
 ```
 
 ## prod ClusterIssuer
+> cloudflare secret 생성방법: https://cert-manager.io/docs/configuration/acme/dns01/cloudflare/#api-keys
+
 ```yaml
 apiVersion: cert-manager.io/v1
 kind: ClusterIssuer
@@ -53,11 +60,14 @@ spec:
     # Name of a secret used to store the ACME account private key
     privateKeySecretRef:
       name: letsencrypt-staging
-    # Enable the HTTP-01 challenge provider
-    solvers:
-      - http01:
-          ingress:
-            class: nginx
+    # Enable the challenge provider
+    olvers:
+      - dns01:
+          cloudflare:
+            email: <your-email>
+            apiTokenSecretRef:
+              name: cloudflare-api-token-secret
+              key: api-token
 ```
 
 
