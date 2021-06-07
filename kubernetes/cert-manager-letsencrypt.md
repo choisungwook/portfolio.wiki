@@ -60,7 +60,7 @@ spec:
     privateKeySecretRef:
       name: letsencrypt-prod
     # Enable the challenge provider
-    olvers:
+    solvers:
       - dns01:
           cloudflare:
             email: <your-email>
