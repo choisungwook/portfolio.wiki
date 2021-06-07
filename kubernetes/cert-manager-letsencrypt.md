@@ -51,7 +51,7 @@ spec:
 apiVersion: cert-manager.io/v1
 kind: ClusterIssuer
 metadata:
-  name: letsencrypt-staging
+  name: letsencrypt-prod
 spec:
   acme:
     # The ACME server URL
@@ -60,7 +60,7 @@ spec:
     email: <your@email>
     # Name of a secret used to store the ACME account private key
     privateKeySecretRef:
-      name: letsencrypt-staging
+      name: letsencrypt-prod
     # Enable the challenge provider
     olvers:
       - dns01:
