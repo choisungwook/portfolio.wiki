@@ -14,6 +14,7 @@
 # clusterissue 생성
 * 모든 네임스페이스에 적용되는 인증서 주체를 생성
 * 인증서 주체는 stage, prod로 분류
+* solver는 dns-01을 사용하고 provider는 cloudflare을 사용
 
 
 ## stage ClusterIssuer
