@@ -18,7 +18,7 @@
 
 
 ## stage ClusterIssuer
-> cloudflare secret 생성방법: https://cert-manager.io/docs/configuration/acme/dns01/cloudflare/#api-keys
+> cloudflare api-token -> k8s secret 생성방법: https://cert-manager.io/docs/configuration/acme/dns01/cloudflare/#api-keys
 
 ```yaml
 apiVersion: cert-manager.io/v1
@@ -45,7 +45,7 @@ spec:
 ```
 
 ## prod ClusterIssuer
-> cloudflare secret 생성방법: https://cert-manager.io/docs/configuration/acme/dns01/cloudflare/#api-keys
+> cloudflare api-token -> k8s secret 생성방법: https://cert-manager.io/docs/configuration/acme/dns01/cloudflare/#api-keys
 
 ```yaml
 apiVersion: cert-manager.io/v1
