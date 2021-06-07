@@ -70,7 +70,7 @@ spec:
 ```
 
 
-## certificate <-- 사용하지 않음(deprecated)
+## certificate 명세 정의
 ```yaml
 apiVersion: cert-manager.io/v1
 kind: Certificate
@@ -132,12 +132,11 @@ metadata:
   name: nginx-test3
   annotations:
     kubernetes.io/ingress.class: "nginx"
-    cert-manager.io/issuer: "prod"
 spec:
   tls:
     - hosts:
       - test2.choilab.xyz
-      secretName: stage-test-prod-4
+      secretName: test-abcde
   rules:
   - host: test2.choilab.xyz
     http:
@@ -149,7 +148,33 @@ spec:
             name: nginx-test3
             port:
               number: 80
-
 ```
 
+<br>
 
+# 인증서 생성과 ingress에 동시에 적용
+```yaml
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: nginx-test3
+  annotations:
+    kubernetes.io/ingress.class: "nginx"
+    cert-manager.io/issuer: "prod"
+spec:
+  tls:
+    - hosts:
+      - test2.choilab.xyz
+      secretName: stage-test-prod-4 # 생성한 인증서가 저장되는 secret
+  rules:
+  - host: test2.choilab.xyz
+    http:
+      paths:
+      - pathType: Prefix
+        path: "/"
+        backend:
+          service:
+            name: nginx-test3
+            port:
+              number: 80
+```
