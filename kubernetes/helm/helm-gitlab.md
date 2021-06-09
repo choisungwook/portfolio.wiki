@@ -36,7 +36,7 @@ kubectl create ns gitlab
 apiVersion: v1
 kind: Secret
 metadata:
-  name: cloudflare-api-key-secret
+  name: cloudflare-api-token-secret
   namespace: gitlab
 type: Opaque
 stringData:
@@ -87,7 +87,8 @@ global:
   ingress:
     configureCertmanager: true
     annotations:
-        cert-manager.io/issuer: "gitlab-prod"
+        # cert-manager.io/issuer: "gitlab-prod"
+        certmanager.k8s.io/issuer: "gitlab-prod"
     tls:
       enabled: true
 certmanager:
