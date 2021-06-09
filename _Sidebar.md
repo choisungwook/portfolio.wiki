@@ -10,6 +10,7 @@
   * [nexus](https://github.com/choisungwook/portfolio/wiki/nexus)
   * [jenkins](https://github.com/choisungwook/portfolio/wiki/jenkins)
   * [cert-manager](https://github.com/choisungwook/portfolio/wiki/helm-cert-manager)
+  * [gitlab](https://github.com/choisungwook/portfolio/wiki/helm-gitlab)
 * argocd
   * [arogcd user, 권한설정](https://github.com/choisungwook/portfolio/wiki/helm-argocd-user)
   * [argocd login, accesstoekn 생성](https://github.com/choisungwook/portfolio/wiki/argocd-login)
