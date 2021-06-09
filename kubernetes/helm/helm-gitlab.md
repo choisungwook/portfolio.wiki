@@ -74,7 +74,7 @@ global:
   edition: ce
   hosts:
     domain: choilab.xyz
-    externalIP: 192.168.25.80
+    # externalIP: 192.168.25.80
     gitlab:
       name: gitlab.choilab.xyz
       https: true
