@@ -40,7 +40,7 @@ spec:
           cloudflare:
             email: <your-email>
             apiTokenSecretRef:
-              name: cloudflare-api-token-secret #cloudflare api token
+              name: cloudflare-api-key-secret #cloudflare api token
               key: api-token
 ```
 
@@ -65,7 +65,7 @@ spec:
           cloudflare:
             email: <your-email>
             apiTokenSecretRef:
-              name: cloudflare-api-token-secret #cloudflare api token
+              name: cloudflare-api-key-secret #cloudflare api token
               key: api-token
 ```
 
