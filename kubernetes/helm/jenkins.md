@@ -1,9 +1,12 @@
 - [default ingress 설정](#default-ingress-설정)
 - [docker.sock 마운트](#dockersock-마운트)
-- [cert-manager 사용](#cert-manager-사용)
+- [cert-manager 연동 예제](#cert-manager-연동-예제)
   - [cloudflare 액세스토큰 secret 생성](#cloudflare-액세스토큰-secret-생성)
   - [issuer 생성](#issuer-생성)
   - [helm override_values.yaml](#helm-override_valuesyaml)
+- [nodeselector 예제](#nodeselector-예제)
+  - [label 설정](#label-설정)
+  - [override_values.yaml](#override_valuesyaml)
 
 # default ingress 설정
 이 예제는 ingress subapth를 사용합니다.
@@ -51,7 +54,7 @@ persistence:
 
 <br>
 
-# cert-manager 사용
+# cert-manager 연동 예제
 이 예제는 dns-01 solver을 사용하고 cloudflare를 사용합니다.
 
 ## cloudflare 액세스토큰 secret 생성
@@ -110,4 +113,31 @@ controller:
 
     annotations:
       cert-manager.io/issuer: "jenkins-prodissuser"
+```
+
+<br>
+
+# nodeselector 예제
+이 예제는 docker라벨이 활성화된 워커노드에 nodeselector를 설정하는 예제입니다.
+
+## label 설정
+```sh
+kubectl label nodes <your-node-name> docker=activate
+```
+
+## override_values.yaml
+
+```yaml
+controller:
+  image: "choisunguk/jenkins"
+  tag: "v5"
+  serviceType: ClusterIP
+  installPlugins: []
+
+  nodeSelector:
+    docker: activate
+
+agent:
+  nodeSelector:
+    docker: activate
 ```
