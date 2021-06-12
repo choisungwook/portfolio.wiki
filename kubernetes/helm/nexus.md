@@ -14,7 +14,14 @@
 <br>
 
 # 준비
-* 동적 프로비저닝
+* 쿠버네티스 설치와 클러스터 구성
+* helm3 설치
+* cert-manager 설치와 사용방법 이해
+  * https://youtu.be/jkAlpv4WAUg 참고
+* 외부 도메인/네임서버
+* 실습에서는 네임서버를 cloudflare사용
+* 동적 프로비저닝 활성화
+
 
 <br>
 
@@ -134,6 +141,8 @@ ingress:
       - nexus.choilab.xyz
       secretName: nexus-tls
 ```
+
+<br>
 
 # 설치
 ```sh
