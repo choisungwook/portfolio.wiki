@@ -66,7 +66,7 @@ metadata:
   namespace: jenkins
 type: Opaque
 stringData:
-  api-token: 0PQhIsiuAecMMiW9RIsc8PY4s8nXqjFYWTu5nVv8
+  api-token: <your-token>
 ```
 
 ## issuer 생성
