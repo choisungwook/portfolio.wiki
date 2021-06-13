@@ -30,6 +30,10 @@
   * [when_failed](https://github.com/choisungwook/portfolio/wiki/when_failed)
   * [서비스 관리](https://github.com/choisungwook/portfolio/wiki/ansible_service)
 
+# nexus
+  * [nexus 백업](https://github.com/choisungwook/portfolio/wiki/nexus_backup)
+  * [nexus private helm repo에 helm 패키지 업로드](https://github.com/choisungwook/portfolio/wiki/nexus_upload_helmpackage)
+
 # vagrant
 * [파일 복사방법](https://github.com/choisungwook/portfolio/wiki/vagrant_copy)
 * [yaml파일 로드](https://github.com/choisungwook/portfolio/wiki/vagrant_configyaml)
@@ -40,7 +44,6 @@
   * [global config](https://github.com/choisungwook/portfolio/wiki/windows_globalconfig)
   * [restapi 계정생성](https://github.com/choisungwook/portfolio/wiki/createuser)
   * [git self-signed 등록](https://github.com/choisungwook/portfolio/wiki/gitlab_selfsigned)
-* [nexus 백업](https://github.com/choisungwook/portfolio/wiki/nexus_backup)
 
 # 리눅스
 * [chrony 설정](https://github.com/choisungwook/portfolio/wiki/chrony)
