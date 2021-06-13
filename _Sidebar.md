@@ -14,12 +14,15 @@
 * argocd
   * [arogcd user, 권한설정](https://github.com/choisungwook/portfolio/wiki/helm-argocd-user)
   * [argocd login, accesstoekn 생성](https://github.com/choisungwook/portfolio/wiki/argocd-login)
-* tekton
+* tekton(deprecated)
   * [tekton 설치](https://github.com/choisungwook/portfolio/wiki/tekton_install)
   * [tekton 스프링부트](https://github.com/choisungwook/portfolio/wiki/tekton-springboot)
 * cert-manager
   * [let's encrypt](https://github.com/choisungwook/portfolio/wiki/cert-manager-letsencrypt)
   * [cert-manager self-signed](https://github.com/choisungwook/portfolio/wiki/cert-manager-selfsigned)
+* nexus
+  * [nexus 백업](https://github.com/choisungwook/portfolio/wiki/nexus_backup)
+  * [nexus private helm repo에 helm 패키지 업로드](https://github.com/choisungwook/portfolio/wiki/nexus_upload_helmpackage)
 * 기타
   * [쿠버네티스 인증서 갱신](https://github.com/choisungwook/portfolio/wiki/renew_certificate)
   * [cluster-admin 권한을 갖는 serviceaccount 계정 생성](https://github.com/choisungwook/portfolio/wiki/cluster-admin)
@@ -29,10 +32,6 @@
   * [파일복사](https://github.com/choisungwook/portfolio/wiki/ansible_copyfile)
   * [when_failed](https://github.com/choisungwook/portfolio/wiki/when_failed)
   * [서비스 관리](https://github.com/choisungwook/portfolio/wiki/ansible_service)
-
-# nexus
-  * [nexus 백업](https://github.com/choisungwook/portfolio/wiki/nexus_backup)
-  * [nexus private helm repo에 helm 패키지 업로드](https://github.com/choisungwook/portfolio/wiki/nexus_upload_helmpackage)
 
 # vagrant
 * [파일 복사방법](https://github.com/choisungwook/portfolio/wiki/vagrant_copy)
