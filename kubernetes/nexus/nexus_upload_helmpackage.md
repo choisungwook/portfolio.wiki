@@ -9,7 +9,7 @@ helm 패키지
 <br>
 
 ## 업로드 과정
-# nexus 관리자 계정과 비밀번호를 환경변수로 설정
+## nexus 관리자 계정과 비밀번호를 환경변수로 설정
 helm 패키지를 업로드 할 때 사용
 ```sh
 nexus_user=admin
