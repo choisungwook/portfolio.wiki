@@ -53,6 +53,7 @@
 
 # 젠킨스
 * [rest_api](https://github.com/choisungwook/portfolio/wiki/jenkins_restapi)
+* [pod template](https://github.com/choisungwook/portfolio/wiki/jenkins_podtemplate)
 
 # 파이썬
 * [logging 모듈 yaml설정](https://github.com/choisungwook/portfolio/wiki/logger)
