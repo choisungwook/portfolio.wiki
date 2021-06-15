@@ -11,6 +11,7 @@
 
 # 기업 공개 사례
 * [1] [데브시스터즈: [NDC21-프로그래밍] 게임 서버를 품은 쿠버네티스](https://youtu.be/8R4DDEqjc0I)
+* [2] [mesh-korea CI/CD 도입기](https://mesh.dev/20210208-dev-notes-002-ci-cd/)
 
 <br>
 
