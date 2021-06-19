@@ -11,6 +11,7 @@
   * [jenkins](https://github.com/choisungwook/portfolio/wiki/jenkins)
   * [cert-manager](https://github.com/choisungwook/portfolio/wiki/helm-cert-manager)
   * [gitlab cert-manager 버전](https://github.com/choisungwook/portfolio/wiki/helm-gitlab)
+  * [loki stack(loki, plume, grafana)](https://github.com/choisungwook/portfolio/wiki/helm-lokistack)
 * argocd
   * [arogcd user, 권한설정](https://github.com/choisungwook/portfolio/wiki/helm-argocd-user)
   * [argocd login, accesstoekn 생성](https://github.com/choisungwook/portfolio/wiki/argocd-login)
