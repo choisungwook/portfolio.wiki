@@ -25,24 +25,24 @@ helm repo update
 replicaCount: 1
 env:
   LDAP_ORGANISATION: "choilab"
-  LDAP_DOMAIN: "choilab.xyz"
+  LDAP_DOMAIN: "demo.com"
   LDAP_TLS: "false"
-
-phpldapadmin:
-  ingress:
-    hosts:
-    - phpldapadmin.choilab.xyz
+  LDAP_TLS_ENFORCE: "false"
+  LDAP_REMOVE_CONFIG_AFTER_SETUP: "true"
+  LDAP_READONLY_USER: "true"
+  LDAP_READONLY_USER_USERNAME: readonly
+  LDAP_READONLY_USER_MASSWORD: password
 
 adminPassword: password
 configPassword: password
 
 customLdifFiles:
-  initial-ous.ldif: |-
-    dn: ou=People,dc=ssotest,dc=staging,dc=talkingquickly,dc=co,dc=uk
+  initial.ldif: |-
+    dn: ou=User,dc=demo,dc=com
     objectClass: organizationalUnit
-    ou: People
+    ou: User
 
-    dn: ou=Group,dc=ssotest,dc=staging,dc=talkingquickly,dc=co,dc=uk
+    dn: ou=User,dc=demo,dc=com
     objectClass: organizationalUnit
     ou: Group
 ```
@@ -55,6 +55,19 @@ helm install -n ldap --create-namespace -f override_values.yaml ldap  helm-openl
 ```
 
 <br>
+
+# ldap 설정 확인
+
+## pod port-forward
+```sh
+kubectl port-forward --namespace ldap ldap-openldap-stack-ha-0 12000:389
+```
+
+## ldapsearch 명령어 실행
+> ldeapsearch 명령어가 설치되어 있어야 한다.
+```sh
+ldapsearch -x -H ldap://127.0.0.1:12000 -b dc=demo,dc=com -D "cn=admin,dc=demo,dc=com" -w password
+```
 
 # 참고자료
 * https://www.talkingquickly.co.uk/installing-keycloak-kubernetes-helm
