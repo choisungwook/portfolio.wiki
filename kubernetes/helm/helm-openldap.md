@@ -33,6 +33,15 @@ env:
   LDAP_READONLY_USER_USERNAME: readonly
   LDAP_READONLY_USER_MASSWORD: password
 
+phpldapadmin:
+  ingress:
+    hosts:
+    - phpldapadmin.choilab.xyz
+  env:
+    PHPLDAPADMIN_LDAP_HOSTS: "ldap://ldap-openldap-stack-ha-headless.ldap.svc:389"
+    PHPLDAPADMIN_HTTPS: "false"
+    PHPLDAPADMIN_TRUST_PROXY_SSL: "true"
+
 adminPassword: password
 configPassword: password
 
