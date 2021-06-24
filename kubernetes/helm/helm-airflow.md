@@ -23,11 +23,11 @@ helm repo update
 webserver:
   resources:
     limits:
-      cpu: 1
-      memory: 1Gi
+      cpu: 4
+      memory: 4Gi
     requests:
-      cpu: 1
-      memory: 1Gi
+      cpu: 4
+      memory: 4Gi
   service:
     type: NodePort
 extraEnv: |
