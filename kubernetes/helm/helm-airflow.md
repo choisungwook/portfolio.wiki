@@ -46,5 +46,10 @@ helm install -n airflow -f override_values.yaml airflow apache-airflow/airflow
 
 <br>
 
+# 웹 대시보드 접속
+* 샘플이 임포트되어야 정상
+
+![](https://github.com/choisungwook/portfolio/blob/master/wikiimgs/airflow_webserver_dashboard.png)
+
 # 참고자료
 * https://youtu.be/GDOw8ByzMyY
