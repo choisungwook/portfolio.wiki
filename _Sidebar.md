@@ -77,4 +77,4 @@
 # 기타
 * [학습에 유용한 링크 정리](https://github.com/choisungwook/portfolio/wiki/open_lecture)
 * [git push할때 특정파일은 강제로 LF적용](https://github.com/choisungwook/portfolio/wiki/gitattributes)
-* [windows10에 chocolatey 설치](./etc/install_chocolatey.md)
+* [windows10에 chocolatey 설치](https://github.com/choisungwook/portfolio/wiki/install_chocolatey)
