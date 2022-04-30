@@ -74,6 +74,9 @@
   * [jinja2 dict](https://github.com/choisungwook/portfolio/wiki/jinja_dict)
   * [flask-login - currentuser](https://github.com/choisungwook/portfolio/wiki/flasklogin_currentuser)
 
+# 테라폼
+* [windows10에 테라폼 설치](https://github.com/choisungwook/portfolio/wiki/install_terraform_inwindows)
+
 # 기타
 * [학습에 유용한 링크 정리](https://github.com/choisungwook/portfolio/wiki/open_lecture)
 * [git push할때 특정파일은 강제로 LF적용](https://github.com/choisungwook/portfolio/wiki/gitattributes)
