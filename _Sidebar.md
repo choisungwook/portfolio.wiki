@@ -54,6 +54,7 @@
 * [nfs서버 설치](https://github.com/choisungwook/portfolio/wiki/nfs)
 * [tree 명령어](https://github.com/choisungwook/portfolio/wiki/tree)
 * [selinux 비활성화](https://github.com/choisungwook/portfolio/wiki/disable_selinux)
+* [ps패키지 설치](https://github.com/choisungwook/portfolio/wiki/install_ps)
 
 # 젠킨스
 * [rest_api](https://github.com/choisungwook/portfolio/wiki/jenkins_restapi)
