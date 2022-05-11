@@ -55,6 +55,7 @@
 * [tree 명령어](https://github.com/choisungwook/portfolio/wiki/tree)
 * [selinux 비활성화](https://github.com/choisungwook/portfolio/wiki/disable_selinux)
 * [ps패키지 설치](https://github.com/choisungwook/portfolio/wiki/install_ps)
+* [파일생성시 타임스탬프 수정](https://github.com/choisungwook/portfolio/wiki/file_timestamp)
 
 # 젠킨스
 * [rest_api](https://github.com/choisungwook/portfolio/wiki/jenkins_restapi)
