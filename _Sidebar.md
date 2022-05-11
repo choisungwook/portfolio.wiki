@@ -79,6 +79,9 @@
 # 테라폼
 * [windows10에 테라폼 설치](https://github.com/choisungwook/portfolio/wiki/install_terraform_inwindows)
 
+# redis
+* [redis 모니터링](https://github.com/choisungwook/portfolio/wiki/redis_monitor)
+
 # 기타
 * [학습에 유용한 링크 정리](https://github.com/choisungwook/portfolio/wiki/open_lecture)
 * [git push할때 특정파일은 강제로 LF적용](https://github.com/choisungwook/portfolio/wiki/gitattributes)
