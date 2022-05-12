@@ -56,6 +56,7 @@
 * [selinux 비활성화](https://github.com/choisungwook/portfolio/wiki/disable_selinux)
 * [ps패키지 설치](https://github.com/choisungwook/portfolio/wiki/install_ps)
 * [파일생성시 타임스탬프 수정](https://github.com/choisungwook/portfolio/wiki/file_timestamp)
+* [타임존 수정](https://github.com/choisungwook/portfolio/wiki/change_timezone)
 
 # 젠킨스
 * [rest_api](https://github.com/choisungwook/portfolio/wiki/jenkins_restapi)
