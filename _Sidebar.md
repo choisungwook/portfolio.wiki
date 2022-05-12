@@ -34,6 +34,7 @@
 
 # aws
 * [환경변수 프로파일 오버라이딩](https://github.com/choisungwook/portfolio/wiki/aws_environment_profile)
+* [codecommit 특정브랜치 권한 제한](https://github.com/choisungwook/portfolio/wiki/aws_dency_codecommit_policy)
 
 
 # ansible
