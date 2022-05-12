@@ -33,7 +33,7 @@
   * [쉘명령어를 stdout으로 출력](https://github.com/choisungwook/portfolio/wiki/stdout_inputcommand)
 
 # aws
-* [환경변수 프로파일 업로드](https://github.com/choisungwook/portfolio/wiki/aws_environment_profile)
+* [환경변수 프로파일 오버라이딩](https://github.com/choisungwook/portfolio/wiki/aws_environment_profile)
 
 
 # ansible
