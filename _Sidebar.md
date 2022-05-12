@@ -33,27 +33,17 @@
 
 </details>
 
-# aws
+<details markdown="1">
+<summary>aws</summary>
+
 * [환경변수 프로파일 오버라이딩](https://github.com/choisungwook/portfolio/wiki/aws_environment_profile)
 * [codecommit 특정브랜치 권한 제한](https://github.com/choisungwook/portfolio/wiki/aws_dency_codecommit_policy)
 
-# ansible
-  * [파일복사](https://github.com/choisungwook/portfolio/wiki/ansible_copyfile)
-  * [when_failed](https://github.com/choisungwook/portfolio/wiki/when_failed)
-  * [서비스 관리](https://github.com/choisungwook/portfolio/wiki/ansible_service)
+</details>
 
-# vagrant
-* [파일 복사방법](https://github.com/choisungwook/portfolio/wiki/vagrant_copy)
-* [yaml파일 로드](https://github.com/choisungwook/portfolio/wiki/vagrant_configyaml)
+<details markdown="1">
+<summary>리눅스</summary>
 
-# 소프트웨어 설정
-* gitlab
-  * [gitlab-chart 주소](https://github.com/choisungwook/portfolio/wiki/gitlab-charts)
-  * [global config](https://github.com/choisungwook/portfolio/wiki/windows_globalconfig)
-  * [restapi 계정생성](https://github.com/choisungwook/portfolio/wiki/createuser)
-  * [git self-signed 등록](https://github.com/choisungwook/portfolio/wiki/gitlab_selfsigned)
-
-# 리눅스
 * [chrony 설정](https://github.com/choisungwook/portfolio/wiki/chrony)
 * [timedatectl](https://github.com/choisungwook/portfolio/wiki/timedatectl)
 * [nfs서버 설치](https://github.com/choisungwook/portfolio/wiki/nfs)
@@ -64,9 +54,31 @@
 * [타임존 수정](https://github.com/choisungwook/portfolio/wiki/change_timezone)
 * [마지막 수정시간이 하루이상 지난 파일삭제](https://github.com/choisungwook/portfolio/wiki/delete_file_using_find)
 
-# 젠킨스
-* [rest_api](https://github.com/choisungwook/portfolio/wiki/jenkins_restapi)
-* [pod template](https://github.com/choisungwook/portfolio/wiki/jenkins_podtemplate)
+</details>
+
+<details markdown="1">
+<summary>기타</summary>
+
+* vagrant
+  * [파일 복사방법](https://github.com/choisungwook/portfolio/wiki/vagrant_copy)
+  * [yaml파일 로드](https://github.com/choisungwook/portfolio/wiki/vagrant_configyaml)
+
+* jenkins
+  * [rest_api](https://github.com/choisungwook/portfolio/wiki/jenkins_restapi)
+  * [pod template](https://github.com/choisungwook/portfolio/wiki/jenkins_podtemplate)
+
+* ansible
+  * [파일복사](https://github.com/choisungwook/portfolio/wiki/ansible_copyfile)
+  * [when_failed](https://github.com/choisungwook/portfolio/wiki/when_failed)
+  * [서비스 관리](https://github.com/choisungwook/portfolio/wiki/ansible_service)
+
+* gitlab
+  * [gitlab-chart 주소](https://github.com/choisungwook/portfolio/wiki/gitlab-charts)
+  * [global config](https://github.com/choisungwook/portfolio/wiki/windows_globalconfig)
+  * [restapi 계정생성](https://github.com/choisungwook/portfolio/wiki/createuser)
+  * [git self-signed 등록](https://github.com/choisungwook/portfolio/wiki/gitlab_selfsigned)
+
+</details>
 
 # 파이썬
 * [logging 모듈 yaml설정](https://github.com/choisungwook/portfolio/wiki/logger)
