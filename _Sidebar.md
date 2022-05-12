@@ -57,6 +57,7 @@
 * [ps패키지 설치](https://github.com/choisungwook/portfolio/wiki/install_ps)
 * [파일생성시 타임스탬프 수정](https://github.com/choisungwook/portfolio/wiki/file_timestamp)
 * [타임존 수정](https://github.com/choisungwook/portfolio/wiki/change_timezone)
+* [마지막 수정시간이 하루이상 지난 파일삭제](https://github.com/choisungwook/portfolio/wiki/delete_file_using_find)
 
 # 젠킨스
 * [rest_api](https://github.com/choisungwook/portfolio/wiki/jenkins_restapi)
