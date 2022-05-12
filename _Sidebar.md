@@ -56,6 +56,32 @@
 
 </details>
 
+
+<details markdown="1">
+<summary>개발</summary>
+
+# 파이썬
+* 공통
+  * [logging 모듈 yaml설정](https://github.com/choisungwook/portfolio/wiki/logger)
+  * [request bearer token 설정](https://github.com/choisungwook/portfolio/wiki/requests_auth)
+  * [requset https-selfsigned인증서 요청거절 해결](https://github.com/choisungwook/portfolio/wiki/request_selfsigned)
+  * [argparse](https://github.com/choisungwook/portfolio/wiki/argparse)
+  * [커스텀예외정의](https://github.com/choisungwook/portfolio/wiki/customexception)
+* flask
+  * [flask ORM - sqlalchemy](https://github.com/choisungwook/portfolio/wiki/sqlalchemy)
+  * [jinja2 flash message](https://github.com/choisungwook/portfolio/wiki/jinja2_flash)
+  * [jinja2 dict](https://github.com/choisungwook/portfolio/wiki/jinja_dict)
+  * [flask-login - currentuser](https://github.com/choisungwook/portfolio/wiki/flasklogin_currentuser)
+
+</details>
+
+<details markdown="1">
+<summary>테라폼</summary>
+
+* [windows10에 테라폼 설치](https://github.com/choisungwook/portfolio/wiki/install_terraform_inwindows)
+
+</details>
+
 <details markdown="1">
 <summary>기타</summary>
 
@@ -78,34 +104,10 @@
   * [restapi 계정생성](https://github.com/choisungwook/portfolio/wiki/createuser)
   * [git self-signed 등록](https://github.com/choisungwook/portfolio/wiki/gitlab_selfsigned)
 
+* redis
+  * [redis 모니터링](https://github.com/choisungwook/portfolio/wiki/redis_monitor)
+
+* 기타
+  * [git push할때 특정파일은 강제로 LF적용](https://github.com/choisungwook/portfolio/wiki/gitattributes)
+  * [windows10에 chocolatey 설치](https://github.com/choisungwook/portfolio/wiki/install_chocolatey)
 </details>
-
-# 파이썬
-* [logging 모듈 yaml설정](https://github.com/choisungwook/portfolio/wiki/logger)
-* [request bearer token 설정](https://github.com/choisungwook/portfolio/wiki/requests_auth)
-* [requset https-selfsigned인증서 요청거절 해결](https://github.com/choisungwook/portfolio/wiki/request_selfsigned)
-* [argparse](https://github.com/choisungwook/portfolio/wiki/argparse)
-* [커스텀예외정의](https://github.com/choisungwook/portfolio/wiki/customexception)
-
-<br>
-
-* flask
-  * [flask ORM - sqlalchemy](https://github.com/choisungwook/portfolio/wiki/sqlalchemy)
-  * [jinja2 flash message](https://github.com/choisungwook/portfolio/wiki/jinja2_flash)
-  * [jinja2 dict](https://github.com/choisungwook/portfolio/wiki/jinja_dict)
-  * [flask-login - currentuser](https://github.com/choisungwook/portfolio/wiki/flasklogin_currentuser)
-
-<details markdown="1">
-<summary>테라폼</summary>
-
-* [windows10에 테라폼 설치](https://github.com/choisungwook/portfolio/wiki/install_terraform_inwindows)
-
-</details>
-
-# redis
-* [redis 모니터링](https://github.com/choisungwook/portfolio/wiki/redis_monitor)
-
-# 기타
-* [학습에 유용한 링크 정리](https://github.com/choisungwook/portfolio/wiki/open_lecture)
-* [git push할때 특정파일은 강제로 LF적용](https://github.com/choisungwook/portfolio/wiki/gitattributes)
-* [windows10에 chocolatey 설치](https://github.com/choisungwook/portfolio/wiki/install_chocolatey)
