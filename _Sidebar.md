@@ -1,5 +1,5 @@
 # 쿠버네티스
-* 템플릿
+> 템플릿
   * [gitlab 사용자정의 template](https://github.com/choisungwook/portfolio/tree/master/kubernetes/template/gitlab)  
   * [nginx-test template](https://github.com/choisungwook/portfolio/wiki/nginx_sample)
   * [argocd-cli template](https://github.com/choisungwook/portfolio/wiki/argocd-cli-template)
@@ -83,8 +83,12 @@
   * [jinja2 dict](https://github.com/choisungwook/portfolio/wiki/jinja_dict)
   * [flask-login - currentuser](https://github.com/choisungwook/portfolio/wiki/flasklogin_currentuser)
 
-# 테라폼
+<details markdown="1">
+<summary>테라폼</summary>
+
 * [windows10에 테라폼 설치](https://github.com/choisungwook/portfolio/wiki/install_terraform_inwindows)
+
+</details>
 
 # redis
 * [redis 모니터링](https://github.com/choisungwook/portfolio/wiki/redis_monitor)
