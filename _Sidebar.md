@@ -32,6 +32,10 @@
   * [cluster-admin 권한을 갖는 serviceaccount 계정 생성](https://github.com/choisungwook/portfolio/wiki/cluster-admin)
   * [쉘명령어를 stdout으로 출력](https://github.com/choisungwook/portfolio/wiki/stdout_inputcommand)
 
+# aws
+* [환경변수 프로파일 업로드](https://github.com/choisungwook/portfolio/wiki/aws_environment_profile)
+
+
 # ansible
   * [파일복사](https://github.com/choisungwook/portfolio/wiki/ansible_copyfile)
   * [when_failed](https://github.com/choisungwook/portfolio/wiki/when_failed)
