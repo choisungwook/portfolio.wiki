@@ -1,10 +1,6 @@
-# 쿠버네티스
-> 템플릿
-  * [gitlab 사용자정의 template](https://github.com/choisungwook/portfolio/tree/master/kubernetes/template/gitlab)  
-  * [nginx-test template](https://github.com/choisungwook/portfolio/wiki/nginx_sample)
-  * [argocd-cli template](https://github.com/choisungwook/portfolio/wiki/argocd-cli-template)
-  * [metalLB template](https://github.com/choisungwook/portfolio/wiki/metalLB)
-  * [network test template](https://github.com/choisungwook/portfolio/wiki/network-tool-pod)
+<details markdown="1">
+<summary>쿠버네티스</summary>
+
 * helm차트
   * [redmine](https://github.com/choisungwook/portfolio/tree/master/kubernetes/helm/redmine)
   * [nexus](https://github.com/choisungwook/portfolio/wiki/nexus)
@@ -15,12 +11,15 @@
   * [openldap](https://github.com/choisungwook/portfolio/wiki/helm-openldap)
   * [keycloak](https://github.com/choisungwook/portfolio/wiki/helm-keycloak)
   * [airflow](https://github.com/choisungwook/portfolio/wiki/helm-airflow)
+* 템플릿
+  * [gitlab 사용자정의 template](https://github.com/choisungwook/portfolio/tree/master/kubernetes/template/gitlab)  
+  * [nginx-test template](https://github.com/choisungwook/portfolio/wiki/nginx_sample)
+  * [argocd-cli template](https://github.com/choisungwook/portfolio/wiki/argocd-cli-template)
+  * [metalLB template](https://github.com/choisungwook/portfolio/wiki/metalLB)
+  * [network test template](https://github.com/choisungwook/portfolio/wiki/network-tool-pod)
 * argocd
   * [arogcd user, 권한설정](https://github.com/choisungwook/portfolio/wiki/helm-argocd-user)
   * [argocd login, accesstoekn 생성](https://github.com/choisungwook/portfolio/wiki/argocd-login)
-* tekton(deprecated)
-  * [tekton 설치](https://github.com/choisungwook/portfolio/wiki/tekton_install)
-  * [tekton 스프링부트](https://github.com/choisungwook/portfolio/wiki/tekton-springboot)
 * cert-manager
   * [let's encrypt](https://github.com/choisungwook/portfolio/wiki/cert-manager-letsencrypt)
   * [cert-manager self-signed](https://github.com/choisungwook/portfolio/wiki/cert-manager-selfsigned)
@@ -32,10 +31,11 @@
   * [cluster-admin 권한을 갖는 serviceaccount 계정 생성](https://github.com/choisungwook/portfolio/wiki/cluster-admin)
   * [쉘명령어를 stdout으로 출력](https://github.com/choisungwook/portfolio/wiki/stdout_inputcommand)
 
+</details>
+
 # aws
 * [환경변수 프로파일 오버라이딩](https://github.com/choisungwook/portfolio/wiki/aws_environment_profile)
 * [codecommit 특정브랜치 권한 제한](https://github.com/choisungwook/portfolio/wiki/aws_dency_codecommit_policy)
-
 
 # ansible
   * [파일복사](https://github.com/choisungwook/portfolio/wiki/ansible_copyfile)
