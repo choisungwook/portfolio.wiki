@@ -30,6 +30,14 @@
   * [쿠버네티스 인증서 갱신](https://github.com/choisungwook/portfolio/wiki/renew_certificate)
   * [cluster-admin 권한을 갖는 serviceaccount 계정 생성](https://github.com/choisungwook/portfolio/wiki/cluster-admin)
   * [쉘명령어를 stdout으로 출력](https://github.com/choisungwook/portfolio/wiki/stdout_inputcommand)
+  * [오버라이딩을 이용한 디버깅](https://github.com/choisungwook/portfolio/wiki/k8s_debug_override)
+
+</details>
+
+<details markdown="1">
+<summary>쿠버네티스</summary>
+
+* [도커 오버라이딩을 이용한 디버깅](https://github.com/choisungwook/portfolio/wiki/debug_override)
 
 </details>
 
