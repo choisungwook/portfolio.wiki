@@ -35,7 +35,7 @@
 </details>
 
 <details markdown="1">
-<summary>쿠버네티스</summary>
+<summary>도커</summary>
 
 * [도커 오버라이딩을 이용한 디버깅](https://github.com/choisungwook/portfolio/wiki/debug_override)
 
