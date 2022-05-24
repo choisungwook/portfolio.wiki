@@ -2,6 +2,7 @@
 <summary>쿠버네티스</summary>
 
 * helm차트
+  * [netshoot pod](https://github.com/choisungwook/portfolio/wiki/k8s_netshoot_run)
   * [redmine](https://github.com/choisungwook/portfolio/tree/master/kubernetes/helm/redmine)
   * [nexus](https://github.com/choisungwook/portfolio/wiki/nexus)
   * [jenkins](https://github.com/choisungwook/portfolio/wiki/jenkins)
